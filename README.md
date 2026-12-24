@@ -10,6 +10,8 @@ This Power BI project analyses workforce, attrition, compensation, performance a
 4. Review performance, promotions and training.
 5. Give leaders one summary of HR health.
 
+https://drive.google.com/file/d/14zoGkh3IUvutU65paYF8lUGElSSNXxa5/view?usp=sharing
+
 ## 3. Tools Used
 | Tool | Use |
 |---|---|
