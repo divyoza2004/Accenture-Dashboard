@@ -99,6 +99,7 @@ Attrition Note =
 ### Step 8: Compensation Analytics
 **Objective:** Compare pay fairly across groups. Add payroll and salary cards, salary bands, department and gender visuals, and a job level table.
 
+<img width="1327" height="737" alt="Screenshot 2026-12-24 111510" src="https://github.com/user-attachments/assets/e8e420c2-e30b-4672-aea6-e6fc3703354b" /> <br> <br>
 
 
 
@@ -114,7 +115,8 @@ Salary Note =
 ### Step 9: Performance & Promotion
 **Objective:** Identify talent and learning progress. Add rating, promotion and training cards, rating distribution, department promotions and a talent table.
 
-![Performance and Promotion](images/05_performance.png)
+<img width="1337" height="745" alt="Screenshot 2026-12-24 111522" src="https://github.com/user-attachments/assets/0cdd2fab-962e-48a3-8e9c-03e70a8d931f" />
+
 
 **Screenshot reading:** Average rating 3.58, promotion rate 26.81%, 22,659 high performers and 92.01% training completion.
 
@@ -130,6 +132,9 @@ Place each note measure in a Card visual. It changes with the slicers.
 
 ### Step 10: Executive Summary
 **Objective:** Summarise headcount, attrition, salary, rating and promotion on one page, with the main risks and actions. A screenshot of this page was not included.
+
+<img width="1331" height="742" alt="Screenshot 2026-12-24 111713" src="https://github.com/user-attachments/assets/76273c75-73a9-4969-84d9-cfa5914f2bb3" /> <br> <br> 
+
 
 ### Step 11: Test and Publish
 **Objective:** Check totals against source data, test slicers and navigation, then publish. Restrict access to salary and employee-level data.
